@@ -37,6 +37,17 @@
             require-prior-idle-ms = <125>;
             quick-tap-ms = <175>;
         };
+
+        lho: left_hand_only {
+            compatible = "zmk,behavior-hold-tap";
+            label = "lho";
+            bindings = <&kp>, <&kp>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <200>;
+            hold-trigger-key-positions = <0 1 2 3 4 14 13 12 11 10 20 21 22 23 24 32 31 30>;
+            flavor = "balanced";
+        };
     };
 
     combos {
@@ -91,7 +102,7 @@
   &kp Q        &kp W        &kp E         &kp R         &hml RA(T) T                                          &kp Y  &kp U         &hmr RA(I) I  &kp O        &kp P
   &hml LGUI A  &hml LALT S  &hml LSHFT D  &hml LCTRL F  &kp G                                                 &kp H  &hmr RCTRL J  &hmr RSHFT K  &hmr LALT L  &hmr RGUI SEMICOLON
   &kp Z        &kp X        &kp C         &kp V         &kp B                                                 &kp N  &hmr RA(M) M  &kp COMMA     &kp DOT      &kp SLASH
-                                          &kp TAB       &lt 2 SPACE   &hml LEFT_CONTROL ESC    &kp BACKSPACE  &mo 1  &kp ENTER
+                                          &kp TAB       &lt 2 SPACE   &lho LEFT_CONTROL ESC    &kp BACKSPACE  &mo 1  &kp ENTER
             >;
 
             display-name = "Base";
