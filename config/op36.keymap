@@ -54,42 +54,42 @@
         compatible = "zmk,combos";
 
         left_par {
-            bindings = <&kp N9>;
+            bindings = <&kp LEFT_PARENTHESIS>;
             key-positions = <14 13>;
         };
 
         right_par {
-            bindings = <&kp NUMBER_0>;
+            bindings = <&kp RIGHT_PARENTHESIS>;
             key-positions = <15 16>;
         };
 
         left_brace {
-            bindings = <&kp LS(GREATER_THAN)>;
+            bindings = <&kp LEFT_BRACE>;
             key-positions = <24 23>;
         };
 
         right_brace {
-            bindings = <&kp LS(SLASH)>;
+            bindings = <&kp RIGHT_BRACE>;
             key-positions = <25 26>;
         };
 
         less {
-            bindings = <&kp RA(O)>;
+            bindings = <&kp LESS_THAN>;
             key-positions = <3 2>;
         };
 
         more {
-            bindings = <&kp RA(P)>;
+            bindings = <&kp GREATER_THAN>;
             key-positions = <6 7>;
         };
 
         left_round_par {
-            bindings = <&kp DOT>;
+            bindings = <&kp LEFT_BRACKET>;
             key-positions = <22 23>;
         };
 
         right_round_par {
-            bindings = <&kp SLASH>;
+            bindings = <&kp RIGHT_BRACKET>;
             key-positions = <26 27>;
         };
     };
@@ -99,10 +99,10 @@
 
         base {
             bindings = <
-  &kp Q        &kp W        &kp E         &kp R         &hml RA(T) T                                          &kp Y  &kp U         &hmr RA(I) I  &kp O        &kp P
-  &hml LGUI A  &hml LALT S  &hml LSHFT D  &hml LCTRL F  &kp G                                                 &kp H  &hmr RCTRL J  &hmr RSHFT K  &hmr LALT L  &hmr RGUI SEMICOLON
-  &kp Z        &kp X        &kp C         &kp V         &kp B                                                 &kp N  &hmr RA(M) M  &kp COMMA     &kp DOT      &kp SLASH
-                                          &kp TAB       &lt 2 SPACE   &lho LEFT_CONTROL ESC    &kp BACKSPACE  &mo 1  &kp ENTER
+  &kp Q        &kp W        &kp E         &kp R         &hml F13 T                                           &kp Y  &kp U         &hmr F14 I    &kp O        &kp P
+  &hml LGUI A  &hml LALT S  &hml LSHFT D  &hml LCTRL F  &kp G                                                &kp H  &hmr RCTRL J  &hmr RSHFT K  &hmr LALT L  &hmr RGUI F15
+  &kp Z        &kp X        &kp C         &kp V         &kp B                                                &kp N  &hmr F16 M    &kp F17       &kp F18      &kp F19
+                                          &kp TAB       &lt 2 SPACE  &lho LEFT_CONTROL ESC    &kp BACKSPACE  &mo 1  &kp ENTER
             >;
 
             display-name = "Base";
@@ -110,10 +110,10 @@
 
         sym {
             bindings = <
-  &kp LS(BACKSLASH)  &kp RA(GRAVE)    &kp N7                 &kp NUMBER_1            &kp SEMI                              &kp PLUS   &kp NUMBER_1         &kp NUMBER_2         &kp NUMBER_3        &none
-  &hml LGUI BSLH     &hml LALT GRAVE  &hml LSHFT LEFT_BRACE  &hml LCTRL RIGHT_BRACE  &kp NUMBER_2                          &kp MINUS  &hmr RCTRL NUMBER_4  &hmr RSHFT NUMBER_5  &hmr LALT NUMBER_6  &hmr RGUI N0
-  &kp RA(BACKSLASH)  &kp LS(GRAVE)    &kp LS(LEFT_BRACE)     &kp LS(RIGHT_BRACE)     &kp UNDERSCORE                        &kp EQUAL  &kp NUMBER_7         &kp N8               &kp N9              &none
-                                                             &kp CAPSLOCK            &trans          &kp DELETE    &trans  &trans     &trans
+  &kp PIPE         &kp GRAVE               &kp QUESTION      &kp EXCL        &kp TILDE                             &kp PLUS   &kp LS(NUMBER_1)     &kp NUMBER_2         &kp NUMBER_3        &none
+  &hml LGUI SLASH  &hml LALT SINGLE_QUOTE  &hml LSHFT COMMA  &hml LCTRL DOT  &none                                 &kp MINUS  &hmr RCTRL NUMBER_4  &hmr RSHFT NUMBER_5  &hmr LALT NUMBER_6  &hmr RGUI N0
+  &kp BACKSLASH    &kp DOUBLE_QUOTES       &kp SEMI          &kp COLON       &kp UNDERSCORE                        &kp EQUAL  &kp NUMBER_7         &kp N8               &none               &none
+                                                             &kp CAPSLOCK    &trans          &kp DELETE    &trans  &trans     &trans
             >;
 
             display-name = "Symbols";
@@ -121,10 +121,10 @@
 
         nav {
             bindings = <
-  &trans                  &kp LS(NUMBER_3)        &kp LS(NUMBER_2)                &kp LS(N1)                        &trans                        &kp HOME        &kp PAGE_DOWN          &kp PAGE_UP          &kp END                &kp PRINTSCREEN
-  &hml (LEFT_GUI) LS(N0)  &hml (LEFT_ALT) LS(N6)  &hml (LEFT_SHIFT) LS(NUMBER_5)  &hml (LEFT_CONTROL) LS(NUMBER_4)  &kp ENTER                     &kp LEFT_ARROW  &hmr RCTRL DOWN_ARROW  &hmr RSHFT UP_ARROW  &hmr LALT RIGHT_ARROW  &hmr RIGHT_GUI RIGHT_GUI
-  &kp LEFT_GUI            &kp LS(N9)              &kp LS(N8)                      &kp LS(N7)                        &kp DELETE                    &none           &none                  &none                &none                  &none
-                                                                                  &trans                            &trans      &trans    &trans  &trans          &trans
+  &trans            &kp NUMBER_3      &kp NUMBER_2              &kp N1                      &trans                        &kp HOME        &kp PAGE_DOWN          &kp PAGE_UP          &kp END                &kp PRINTSCREEN
+  &hml LEFT_GUI N0  &hml LEFT_ALT N6  &hml LEFT_SHIFT NUMBER_5  &hml LEFT_CONTROL NUMBER_4  &kp ENTER                     &kp LEFT_ARROW  &hmr RCTRL DOWN_ARROW  &hmr RSHFT UP_ARROW  &hmr LALT RIGHT_ARROW  &hmr RIGHT_GUI RIGHT_GUI
+  &none             &kp N9            &kp N8                    &kp N7                      &kp DELETE                    &none           &none                  &none                &none                  &none
+                                                                &trans                      &trans      &trans    &trans  &trans          &trans
             >;
 
             display-name = "Nav";
