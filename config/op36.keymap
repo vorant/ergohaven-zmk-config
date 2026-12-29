@@ -110,9 +110,9 @@
 
         sym {
             bindings = <
-  &kp PIPE         &kp GRAVE               &kp QUESTION      &kp EXCL        &kp TILDE                             &kp PLUS   &kp LS(NUMBER_1)     &kp NUMBER_2         &kp NUMBER_3        &none
-  &hml LGUI SLASH  &hml LALT SINGLE_QUOTE  &hml LSHFT COMMA  &hml LCTRL DOT  &none                                 &kp MINUS  &hmr RCTRL NUMBER_4  &hmr RSHFT NUMBER_5  &hmr LALT NUMBER_6  &hmr RGUI N0
-  &kp BACKSLASH    &kp DOUBLE_QUOTES       &kp SEMI          &kp COLON       &kp UNDERSCORE                        &kp EQUAL  &kp NUMBER_7         &kp N8               &none               &none
+  &kp PIPE         &kp GRAVE               &kp QUESTION      &kp EXCL        &kp TILDE                             &kp PLUS   &none              &kp AT              &kp HASH         &none
+  &hml LGUI SLASH  &hml LALT SINGLE_QUOTE  &hml LSHFT COMMA  &hml LCTRL DOT  &none                                 &kp MINUS  &hmr RCTRL DOLLAR  &hmr RSHFT PERCENT  &hmr LALT CARET  &hmr RGUI N0
+  &kp BACKSLASH    &kp DOUBLE_QUOTES       &kp SEMI          &kp COLON       &kp UNDERSCORE                        &kp EQUAL  &kp AMPERSAND      &kp ASTERISK        &none            &none
                                                              &kp CAPSLOCK    &trans          &kp DELETE    &trans  &trans     &trans
             >;
 
